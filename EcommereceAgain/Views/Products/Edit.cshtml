@@ -1,0 +1,25 @@
+﻿@model Product
+<h2>Edit Product</h2>
+<form asp-action="Edit" method="post">
+    <div class="mb-3">
+        <label class="form-label">ID</label>
+        <input  asp-for="ProductId" class="form-control" readonly/>
+    </div>
+    <div class="mb-3">
+        <label for="Name" class="form-label">Name</label>
+        <input type="text" asp-for="Name" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label for="Price" class="form-label">Price</label>
+        <input type="number" asp-for="Price" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Description</label>
+        <input class="form-control" asp-for="Description" />
+    </div>
+    <div class="mb-3">
+        <label for="StockQuantity" class="form-label">Stock Quantity</label>
+        <input asp-for="StockQuantity" class="form-control" />
+    </div>
+    <button type="submit" class="btn btn-warning form-control p-2">Edit</button>
+</form>

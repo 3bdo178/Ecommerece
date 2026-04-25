@@ -1,0 +1,25 @@
+﻿@model List<Customer>
+<h2>Customers</h2>
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach(var customer in Model)
+        {
+            <tr>
+                <td>@customer.Name</td>
+                <td>@customer.Email</td>
+                <td>
+                    <a href="/Customers/Edit/@customer.CustomerId" class="btn btn-sm btn-warning">Edit</a>
+                    <a href="/Customers/Delete/@customer.CustomerId" class="btn btn-sm btn-danger ms-2">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+<a href="/Customers/Create" class="btn btn-primary form-control mt-2 p-2">Add New Customer</a>

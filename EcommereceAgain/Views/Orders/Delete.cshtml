@@ -1,0 +1,48 @@
+﻿@using EcommereceAgain.ViewModels
+@model OrderVM
+<h2>Delete Order</h2>
+<form asp-action="Delete" method="post">
+    <div mb-3>
+        <label class="form-label">ID</label>
+        <input asp-for="OrderId" class="form-control" readonly />
+    </div>
+    <div mb-3>
+        <label class="form-label">Order Date</label>
+        <input asp-for="OrderDate" class="form-control" type="datetime-local" readonly/>
+    </div>
+    <div mb-3>
+        <label class="form-label">Customer</label>
+        <select asp-for="CustomerId" asp-items="@(new SelectList(Model.Customers, "CustomerId", "Name"))" class="form-select" disabled>
+            <option value="">-- Choose Customer --</option>
+        </select>
+    </div>
+    <div class="mb-3">
+        <labe class="form-label">Products</labe>
+        <table class="table table-bordered table-sm">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Quantity</th>
+                    <th>UnitPrice</th>
+                </tr>
+            </thead>
+            <tbody>
+                @for (int i = 0; i < Model.OrderItems.Count; i++)
+                {
+                    <tr>
+                        <td>@Model.OrderItems[i].ProductName</td>
+                        <td>
+                            <input asp-for="OrderItems[i].Quantity" type="number" min="0" class="form-control" readonly/>
+                            <input asp-for="OrderItems[i].ProductId" type="hidden" />
+                            <input asp-for="OrderItems[i].Price" type="hidden" />
+                            <input asp-for="OrderItems[i].ProductName" type="hidden" />
+                        </td>
+                        <td>@Model.OrderItems[i].Price</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+    <button type="submit" class="btn btn-danger form-control p-2">Delete</button>
+    
+</form>

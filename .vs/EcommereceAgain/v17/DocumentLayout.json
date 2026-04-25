@@ -1,0 +1,547 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|c:\\users\\yassi\\source\\repos\\ecommereceagain\\ecommereceagain\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|solutionrelative:ecommereceagain\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|c:\\users\\yassi\\source\\repos\\ecommereceagain\\ecommereceagain\\viewmodels\\orderitemvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|solutionrelative:ecommereceagain\\viewmodels\\orderitemvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|c:\\users\\yassi\\source\\repos\\ecommereceagain\\ecommereceagain\\repo\\orderrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|solutionrelative:ecommereceagain\\repo\\orderrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|c:\\users\\yassi\\source\\repos\\ecommereceagain\\ecommereceagain\\repo\\customerrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|solutionrelative:ecommereceagain\\repo\\customerrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|c:\\users\\yassi\\source\\repos\\ecommereceagain\\ecommereceagain\\views\\orders\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|solutionrelative:ecommereceagain\\views\\orders\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|c:\\users\\yassi\\source\\repos\\ecommereceagain\\ecommereceagain\\views\\orders\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|solutionrelative:ecommereceagain\\views\\orders\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|c:\\users\\yassi\\source\\repos\\ecommereceagain\\ecommereceagain\\views\\orders\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|solutionrelative:ecommereceagain\\views\\orders\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|c:\\users\\yassi\\source\\repos\\ecommereceagain\\ecommereceagain\\views\\orders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|solutionrelative:ecommereceagain\\views\\orders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|c:\\users\\yassi\\source\\repos\\ecommereceagain\\ecommereceagain\\viewmodels\\ordervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|solutionrelative:ecommereceagain\\viewmodels\\ordervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|c:\\users\\yassi\\source\\repos\\ecommereceagain\\ecommereceagain\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|solutionrelative:ecommereceagain\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|c:\\users\\yassi\\source\\repos\\ecommereceagain\\ecommereceagain\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|solutionrelative:ecommereceagain\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|c:\\users\\yassi\\source\\repos\\ecommereceagain\\ecommereceagain\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|solutionrelative:ecommereceagain\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|c:\\users\\yassi\\source\\repos\\ecommereceagain\\ecommereceagain\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|solutionrelative:ecommereceagain\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|c:\\users\\yassi\\source\\repos\\ecommereceagain\\ecommereceagain\\views\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|solutionrelative:ecommereceagain\\views\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|c:\\users\\yassi\\source\\repos\\ecommereceagain\\ecommereceagain\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|solutionrelative:ecommereceagain\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|c:\\users\\yassi\\source\\repos\\ecommereceagain\\ecommereceagain\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|solutionrelative:ecommereceagain\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|c:\\users\\yassi\\source\\repos\\ecommereceagain\\ecommereceagain\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|solutionrelative:ecommereceagain\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|c:\\users\\yassi\\source\\repos\\ecommereceagain\\ecommereceagain\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|solutionrelative:ecommereceagain\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|c:\\users\\yassi\\source\\repos\\ecommereceagain\\ecommereceagain\\repo\\productrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|solutionrelative:ecommereceagain\\repo\\productrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|c:\\users\\yassi\\source\\repos\\ecommereceagain\\ecommereceagain\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|solutionrelative:ecommereceagain\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|c:\\users\\yassi\\source\\repos\\ecommereceagain\\ecommereceagain\\views\\customers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|solutionrelative:ecommereceagain\\views\\customers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|c:\\users\\yassi\\source\\repos\\ecommereceagain\\ecommereceagain\\views\\customers\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|solutionrelative:ecommereceagain\\views\\customers\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|c:\\users\\yassi\\source\\repos\\ecommereceagain\\ecommereceagain\\views\\customers\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|solutionrelative:ecommereceagain\\views\\customers\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|c:\\users\\yassi\\source\\repos\\ecommereceagain\\ecommereceagain\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|solutionrelative:ecommereceagain\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|c:\\users\\yassi\\source\\repos\\ecommereceagain\\ecommereceagain\\views\\customers\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|solutionrelative:ecommereceagain\\views\\customers\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|c:\\users\\yassi\\source\\repos\\ecommereceagain\\ecommereceagain\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|solutionrelative:ecommereceagain\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|c:\\users\\yassi\\source\\repos\\ecommereceagain\\ecommereceagain\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|solutionrelative:ecommereceagain\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|c:\\users\\yassi\\source\\repos\\ecommereceagain\\ecommereceagain\\repo\\irepo\\iorderrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|solutionrelative:ecommereceagain\\repo\\irepo\\iorderrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|c:\\users\\yassi\\source\\repos\\ecommereceagain\\ecommereceagain\\repo\\irepo\\iproductrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|solutionrelative:ecommereceagain\\repo\\irepo\\iproductrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|c:\\users\\yassi\\source\\repos\\ecommereceagain\\ecommereceagain\\repo\\irepo\\icustomerrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|solutionrelative:ecommereceagain\\repo\\irepo\\icustomerrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|c:\\users\\yassi\\source\\repos\\ecommereceagain\\ecommereceagain\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E2796005-1E84-4CDE-9CDB-73EEC5AE2C30}|EcommereceAgain\\EcommereceAgain.csproj|solutionrelative:ecommereceagain\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "EcommereceAgain\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "EcommereceAgain\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAAAGAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T16:29:26.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderItemVM.cs",
+              "DocumentMoniker": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\ViewModels\\OrderItemVM.cs",
+              "RelativeDocumentMoniker": "EcommereceAgain\\ViewModels\\OrderItemVM.cs",
+              "ToolTip": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\ViewModels\\OrderItemVM.cs",
+              "RelativeToolTip": "EcommereceAgain\\ViewModels\\OrderItemVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T16:49:21.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Views\\Orders\\Index.cshtml",
+              "RelativeDocumentMoniker": "EcommereceAgain\\Views\\Orders\\Index.cshtml",
+              "ToolTip": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Views\\Orders\\Index.cshtml",
+              "RelativeToolTip": "EcommereceAgain\\Views\\Orders\\Index.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADAAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-25T16:43:46.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderRepo.cs",
+              "DocumentMoniker": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Repo\\OrderRepo.cs",
+              "RelativeDocumentMoniker": "EcommereceAgain\\Repo\\OrderRepo.cs",
+              "ToolTip": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Repo\\OrderRepo.cs",
+              "RelativeToolTip": "EcommereceAgain\\Repo\\OrderRepo.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAADwvyMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T12:29:32.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomerRepo.cs",
+              "DocumentMoniker": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Repo\\CustomerRepo.cs",
+              "RelativeDocumentMoniker": "EcommereceAgain\\Repo\\CustomerRepo.cs",
+              "ToolTip": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Repo\\CustomerRepo.cs",
+              "RelativeToolTip": "EcommereceAgain\\Repo\\CustomerRepo.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAADwvxkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T12:21:31.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OrderVM.cs",
+              "DocumentMoniker": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\ViewModels\\OrderVM.cs",
+              "RelativeDocumentMoniker": "EcommereceAgain\\ViewModels\\OrderVM.cs",
+              "ToolTip": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\ViewModels\\OrderVM.cs",
+              "RelativeToolTip": "EcommereceAgain\\ViewModels\\OrderVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T16:45:41.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "EcommereceAgain\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Models\\Product.cs",
+              "RelativeToolTip": "EcommereceAgain\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T11:55:27.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Views\\Customers\\Edit.cshtml",
+              "RelativeDocumentMoniker": "EcommereceAgain\\Views\\Customers\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Views\\Customers\\Edit.cshtml",
+              "RelativeToolTip": "EcommereceAgain\\Views\\Customers\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-25T12:51:33.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Views\\Customers\\Delete.cshtml",
+              "RelativeDocumentMoniker": "EcommereceAgain\\Views\\Customers\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Views\\Customers\\Delete.cshtml",
+              "RelativeToolTip": "EcommereceAgain\\Views\\Customers\\Delete.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-25T12:57:57.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Views\\Customers\\Create.cshtml",
+              "RelativeDocumentMoniker": "EcommereceAgain\\Views\\Customers\\Create.cshtml",
+              "ToolTip": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Views\\Customers\\Create.cshtml",
+              "RelativeToolTip": "EcommereceAgain\\Views\\Customers\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-25T12:46:57.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Controllers\\CustomersController.cs",
+              "RelativeDocumentMoniker": "EcommereceAgain\\Controllers\\CustomersController.cs",
+              "ToolTip": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Controllers\\CustomersController.cs",
+              "RelativeToolTip": "EcommereceAgain\\Controllers\\CustomersController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAADwvzsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T12:38:07.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IOrderRepo.cs",
+              "DocumentMoniker": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Repo\\IRepo\\IOrderRepo.cs",
+              "RelativeDocumentMoniker": "EcommereceAgain\\Repo\\IRepo\\IOrderRepo.cs",
+              "ToolTip": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Repo\\IRepo\\IOrderRepo.cs",
+              "RelativeToolTip": "EcommereceAgain\\Repo\\IRepo\\IOrderRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T12:28:37.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "EcommereceAgain\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Models\\Customer.cs",
+              "RelativeToolTip": "EcommereceAgain\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T11:56:33.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IProductRepo.cs",
+              "DocumentMoniker": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Repo\\IRepo\\IProductRepo.cs",
+              "RelativeDocumentMoniker": "EcommereceAgain\\Repo\\IRepo\\IProductRepo.cs",
+              "ToolTip": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Repo\\IRepo\\IProductRepo.cs",
+              "RelativeToolTip": "EcommereceAgain\\Repo\\IRepo\\IProductRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T12:24:04.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Program.cs",
+              "RelativeDocumentMoniker": "EcommereceAgain\\Program.cs",
+              "ToolTip": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Program.cs",
+              "RelativeToolTip": "EcommereceAgain\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAUwAcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T12:16:38.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ICustomerRepo.cs",
+              "DocumentMoniker": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Repo\\IRepo\\ICustomerRepo.cs",
+              "RelativeDocumentMoniker": "EcommereceAgain\\Repo\\IRepo\\ICustomerRepo.cs",
+              "ToolTip": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Repo\\IRepo\\ICustomerRepo.cs",
+              "RelativeToolTip": "EcommereceAgain\\Repo\\IRepo\\ICustomerRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T12:19:58.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\appsettings.json",
+              "RelativeDocumentMoniker": "EcommereceAgain\\appsettings.json",
+              "ToolTip": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\appsettings.json",
+              "RelativeToolTip": "EcommereceAgain\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-25T12:15:30.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Views\\Orders\\Create.cshtml",
+              "RelativeDocumentMoniker": "EcommereceAgain\\Views\\Orders\\Create.cshtml",
+              "ToolTip": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Views\\Orders\\Create.cshtml",
+              "RelativeToolTip": "EcommereceAgain\\Views\\Orders\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-25T17:05:38.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Views\\Orders\\Edit.cshtml",
+              "RelativeDocumentMoniker": "EcommereceAgain\\Views\\Orders\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Views\\Orders\\Edit.cshtml",
+              "RelativeToolTip": "EcommereceAgain\\Views\\Orders\\Edit.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACQAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-25T17:51:21.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Views\\Orders\\Delete.cshtml",
+              "RelativeDocumentMoniker": "EcommereceAgain\\Views\\Orders\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Views\\Orders\\Delete.cshtml",
+              "RelativeToolTip": "EcommereceAgain\\Views\\Orders\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAACGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-25T18:12:47.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "EcommereceAgain\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Models\\Order.cs",
+              "RelativeToolTip": "EcommereceAgain\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T11:57:39.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "EcommereceAgain\\Models\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Models\\OrderItem.cs",
+              "RelativeToolTip": "EcommereceAgain\\Models\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T12:01:19.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Views\\Products\\Delete.cshtml",
+              "RelativeDocumentMoniker": "EcommereceAgain\\Views\\Products\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Views\\Products\\Delete.cshtml",
+              "RelativeToolTip": "EcommereceAgain\\Views\\Products\\Delete.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAABcAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-25T13:33:08.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Views\\Products\\Edit.cshtml",
+              "RelativeDocumentMoniker": "EcommereceAgain\\Views\\Products\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Views\\Products\\Edit.cshtml",
+              "RelativeToolTip": "EcommereceAgain\\Views\\Products\\Edit.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAiwBgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-25T13:28:37.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "EcommereceAgain\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "EcommereceAgain\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAiwB8AAAB3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-25T12:44:35.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "EcommereceAgain\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "EcommereceAgain\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAADwvzoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T13:03:28.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Views\\Products\\Create.cshtml",
+              "RelativeDocumentMoniker": "EcommereceAgain\\Views\\Products\\Create.cshtml",
+              "ToolTip": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Views\\Products\\Create.cshtml",
+              "RelativeToolTip": "EcommereceAgain\\Views\\Products\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-25T13:20:37.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "EcommereceAgain\\Views\\Products\\Index.cshtml",
+              "ToolTip": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "EcommereceAgain\\Views\\Products\\Index.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABwAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-25T13:04:35.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AppDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Models\\AppDBContext.cs",
+              "RelativeDocumentMoniker": "EcommereceAgain\\Models\\AppDBContext.cs",
+              "ToolTip": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Models\\AppDBContext.cs",
+              "RelativeToolTip": "EcommereceAgain\\Models\\AppDBContext.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAwwBEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T12:03:38.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Views\\Customers\\Index.cshtml",
+              "RelativeDocumentMoniker": "EcommereceAgain\\Views\\Customers\\Index.cshtml",
+              "ToolTip": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Views\\Customers\\Index.cshtml",
+              "RelativeToolTip": "EcommereceAgain\\Views\\Customers\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABIAAAByAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-25T12:39:20.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProductRepo.cs",
+              "DocumentMoniker": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Repo\\ProductRepo.cs",
+              "RelativeDocumentMoniker": "EcommereceAgain\\Repo\\ProductRepo.cs",
+              "ToolTip": "C:\\Users\\yassi\\source\\repos\\EcommereceAgain\\EcommereceAgain\\Repo\\ProductRepo.cs",
+              "RelativeToolTip": "EcommereceAgain\\Repo\\ProductRepo.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA1wCcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-25T12:26:27.132Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
